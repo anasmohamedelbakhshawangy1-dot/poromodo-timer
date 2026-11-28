@@ -14,7 +14,7 @@ document.getElementById('start').onclick = function() {
   if (timerInterval) return;
   message.style.display = 'none';
   timerInterval = setInterval(() => {
-    time--;anasmohamedelbakhshawangy1-dot
+    time--;
     updateDisplay();
     if (time <= 0) {
       clearInterval(timerInterval);
