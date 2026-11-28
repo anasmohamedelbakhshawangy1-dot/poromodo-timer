@@ -1,0 +1,42 @@
+body {
+  background: black;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+  padding-top: 100px;
+}
+h1 {
+  font-size: 40px;
+}
+#timer {
+  font-size: 120px;
+  font-weight: bold;
+  text-shadow: 0 0 20px white;
+  margin: 20px;
+}
+button {
+  font-size: 25px;
+  padding: 15px 40px;
+  margin: 10px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+#start { background: #88ad9c; }
+#pause { background: #ffe600; }
+#reset { background: #ff5e5e; color: white; }
+button:hover { transform: scale(1.1); }
+
+#message {
+  display: none;
+  font-size: 35px;
+  color: #00ff88;
+  margin-top: 30px;
+  animation: blink 1s infinite;
+}
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
